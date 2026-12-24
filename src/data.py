@@ -1,6 +1,9 @@
 """Load the STSBench clips and neural responses.
 
 Run `python -m src.data` once to build the cache, check it and save previews.
+
+The clip preparation is adapted from STSBench (MIT, Copyright (c) 2025 Ethan Trepka).
+See THIRD_PARTY_NOTICES.md.
 """
 import json
 import pickle

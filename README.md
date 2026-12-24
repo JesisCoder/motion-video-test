@@ -89,8 +89,13 @@ python -m src.judge
 - Try more kinds of judge.
 - Show the videos while recording from real neurons. Only this can confirm the predictions.
 
+## Licence
+
+My own code is under the [MIT licence](LICENSE). That licence does not cover the parts adapted from other projects, the dataset, the video clips or DorsalNet, which keep their own terms. The neuron readout, loss and training recipe are adapted from STSBench, which built on code released with the THINGS ventral stream dataset (TVSD). Details are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
 ## Credits
 
 1. Valibeigi, Pandey, Pack, Bakhtiari (2026). [Hierarchical control of visual perceptual learning with model-synthesized stimuli](https://www.biorxiv.org/content/10.64898/2026.11.23.768712v1). bioRxiv.
 2. Trepka et al. (2025). [STSBench](https://github.com/et22/stsbench): recordings (CC-BY) and code (MIT). Its clips come from Ego4D.
 3. Mineault, Bakhtiari, Richards, Pack (2021). [Your head is there to move you around](https://papers.nips.cc/paper/2021/file/f1676935f9304b97d59b0738289d2e22-Paper.pdf). NeurIPS. DorsalNet.
+4. [THINGS ventral stream dataset (TVSD)](https://doi.gin.g-node.org/10.12751/g-node.hc7zlv/), CC BY 4.0. Its released code is the origin of the readout.

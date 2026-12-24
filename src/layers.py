@@ -1,6 +1,9 @@
 """How well does each DorsalNet layer predict the neurons? (a replication)
 
 Run `python -m src.layers`.
+
+`load_dorsalnet` is adapted from STSBench (MIT, Copyright (c) 2025 Ethan Trepka).
+See THIRD_PARTY_NOTICES.md.
 """
 import json
 import sys

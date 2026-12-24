@@ -2,6 +2,10 @@
 
 Train and evaluate with `python -m src.judge --core Simple3DConvNet5 --seed 42`.
 A stopped run continues from its last finished epoch.
+
+The readout, loss, smoothness penalty and training recipe are adapted from STSBench
+(MIT, Copyright (c) 2025 Ethan Trepka), which adapted them from code released with the
+THINGS ventral stream dataset (CC BY 4.0). See THIRD_PARTY_NOTICES.md.
 """
 import argparse
 import json

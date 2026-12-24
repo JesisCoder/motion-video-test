@@ -84,3 +84,5 @@ Small differences in the numbers are normal on another computer or library versi
 | STSBench code, with DorsalNet | MIT for the STSBench code. Code from other projects keeps its own licence | No, it is downloaded |
 | Trained judges | Not clearly covered by the clips' licence | No |
 | Generated video pairs | Made by this project from random noise | Yes, in `release/` |
+
+Adapted code and its licences are listed in [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md).
