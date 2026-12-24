@@ -1,0 +1,8 @@
+{
+  "train_clips": 4493,
+  "test_clips": 40,
+  "neurons": 2244,
+  "missing_train_fraction": 0.44004775898178705,
+  "missing_test_fraction": 0.0,
+  "blank_clips": 4
+}

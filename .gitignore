@@ -1,0 +1,11 @@
+# Downloaded or large: never committed
+data/
+external/
+checkpoints/
+.venv/
+
+# Generated clutter
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.log
